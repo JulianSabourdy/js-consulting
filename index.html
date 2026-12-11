@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Julian Sabourdy – Conseil web &amp; IA en entreprise</title>
+  <meta name="description" content="Chef de projet et expert web, formé à l'IA, à la data et à la création de valeur à l'ESSEC Business School. Conseil web, IA &amp; data, pilotage de projet en Île-de-France et à distance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;800&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <style>
+:root{--ink:#0f2a24;--bg:#eaf1ec;--card:#f7faf8;--acc:#c8381c;--mut:#4a5f58;--line:#c9d8d0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 'Open Sans',sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3,.d{font-family:'League Spartan',sans-serif;line-height:1;letter-spacing:-.02em}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .w{display:flex;justify-content:space-between;align-items:center;height:64px}
+header b{font-family:'League Spartan';font-size:20px}
+nav{display:flex;gap:24px;font-size:15px}
+nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:14px 26px;border-radius:4px;text-decoration:none;font-weight:600}
+.btn:hover{background:#a82c15}
+.btn.o{background:none;color:var(--ink);border:1.5px solid var(--ink)}.btn.o:hover{background:var(--ink);color:#fff}
+.hero{padding:96px 0 80px}
+.hero .g{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center}
+.k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:600;margin-bottom:20px}
+h1{font-size:clamp(46px,7vw,96px);font-weight:800}
+h1 em{font-style:normal;color:var(--acc)}
+.hero p.l{font-size:20px;color:var(--mut);margin:28px 0 36px;max-width:560px}
+.hero .b{display:flex;gap:14px;flex-wrap:wrap}
+.panel{background:var(--ink);color:#eaf1ec;padding:36px;border-radius:6px}
+.panel h3{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#9fb8ae;margin-bottom:18px;font-weight:500}
+.panel li{list-style:none;padding:12px 0;border-top:1px solid #2d4a42;font-family:'League Spartan';font-size:22px;font-weight:500}
+.stats{border-block:1px solid var(--ink)}
+.stats .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats div{padding:32px 20px 32px 0}
+.stats b{display:block;font:800 clamp(44px,5vw,68px)/1 'League Spartan';color:var(--acc)}
+.stats span{font-size:15px;color:var(--mut)}
+section{padding:88px 0}
+h2{font-size:clamp(34px,4.4vw,56px);font-weight:700;max-width:760px;margin-bottom:48px}
+.off{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.off article{background:var(--card);border:1px solid var(--line);padding:32px;border-radius:6px}
+.off h3{font-size:28px;margin-bottom:14px}
+.off p{color:var(--mut);font-size:16px;margin-bottom:16px}
+.off li{font-size:15px;margin:6px 0 6px 18px}
+.off article:nth-child(2){background:var(--ink);color:#eaf1ec;border-color:var(--ink)}
+.off article:nth-child(2) p{color:#b4c9c0}
+.ess{background:var(--ink);color:#eaf1ec}
+.ess h2{color:#fff}.ess .k{color:#ff8a6f}
+.ess .g{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.ess p{color:#b4c9c0;margin-bottom:16px}
+.sk{display:grid;gap:0}
+.sk div{padding:18px 0;border-top:1px solid #2d4a42;display:flex;gap:16px}
+.sk b{font:700 22px 'League Spartan';min-width:210px}
+.sk span{color:#b4c9c0;font-size:15px}
+.tl{border-top:1px solid var(--ink)}
+.tl .r{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:28px 0;border-bottom:1px solid var(--line)}
+.tl .dt{font-size:14px;color:var(--acc);font-weight:600}
+.tl h3{font-size:26px;margin-bottom:6px}
+.tl .c{font-weight:600;color:var(--mut);font-size:15px;margin-bottom:8px}
+.tl p{font-size:15.5px;color:var(--mut);max-width:680px}
+.cl{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:48px;font:700 26px 'League Spartan';color:var(--mut)}
+.ct{background:var(--card);border-top:1px solid var(--ink)}
+.ct .g{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+form{display:grid;gap:14px}
+input,textarea{font:inherit;padding:13px 14px;border:1px solid var(--line);border-radius:4px;background:#fff;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--acc);border-color:var(--acc)}
+.ct a.m{display:block;font:700 26px 'League Spartan';margin:6px 0;word-break:break-all}
+footer{padding:28px 0;font-size:14px;color:var(--mut);border-top:1px solid var(--line)}
+@media(max-width:860px){.hero .g,.ess .g,.ct .g,.off{grid-template-columns:1fr}.stats .w{grid-template-columns:1fr 1fr}.tl .r{grid-template-columns:1fr;gap:6px}nav{display:none}.sk div{flex-direction:column;gap:4px}.sk b{min-width:0}.hero{padding:56px 0}section{padding:60px 0}}
+</style>
+ </head>
+ <body>
+  <header>
+   <div class="w">
+    <b>Julian Sabourdy</b>
+    <nav>
+     <a href="#offres">Offres</a><a href="#ia">IA</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact" style="padding:9px 18px;font-size:15px">Me contacter</a>
+   </div>
+  </header>
+  <div class="hero">
+   <div class="w g">
+    <div>
+     <div class="k">Conseil web &amp; IA en entreprise</div>
+     <h1>Le web que je construis depuis 15 ans, <em>l’IA</em> en plus.</h1>
+     <p class="l">Chef de projet et expert web, formé à l’IA, à la data et à la création de valeur à l’ESSEC Business School. J’aide les entreprises à livrer de meilleurs sites, et à utiliser l’IA là où elle change vraiment les choses.</p>
+     <div class="b">
+      <a class="btn" href="#contact">Discutons de votre projet</a><a class="btn o" href="#parcours">Voir mon parcours</a>
+     </div>
+    </div>
+    <aside class="panel">
+     <h3>Je vous accompagne sur</h3>
+     <ul>
+      <li>Sites &amp; plateformes web</li>
+      <li>Cas d’usage IA &amp; data</li>
+      <li>Pilotage Agile des projets</li>
+      <li>Accessibilité &amp; performance</li>
+     </ul>
+    </aside>
+   </div>
+  </div>
+  <div class="stats">
+   <div class="w">
+    <div>
+     <b>15 ans</b><span>de projets web en entreprise</span>
+    </div>
+    <div>
+     <b>8+</b><span>personnes pilotées en Agile</span>
+    </div>
+    <div>
+     <b>62</b><span>pays couverts sur un site international</span>
+    </div>
+    <div>
+     <b>PSPO</b><span>certifié Scrum.org (2023)</span>
+    </div>
+   </div>
+  </div>
+  <section id="offres">
+   <div class="w">
+    <div class="k">Mes offres</div>
+    <h2>Trois façons de vous faire avancer</h2>
+    <div class="off">
+     <article>
+      <h3>Conseil web</h3>
+      <p>Cadrage, refonte, évolution et maintenance de sites et plateformes.</p>
+      <ul>
+       <li>Audit performance &amp; accessibilité (WCAG)</li>
+       <li>Cahier des charges, maquettage, recette</li>
+       <li>Drupal, WordPress, Symfony, JavaScript</li>
+      </ul>
+     </article>
+     <article>
+      <h3>IA &amp; data en entreprise</h3>
+      <p>Identifier les cas d’usage qui créent de la valeur, puis les mettre en œuvre.</p>
+      <ul>
+       <li>Repérage des cas d’usage prioritaires</li>
+       <li>Intégration d’outils d’IA dans vos process</li>
+       <li>Conduite du changement des équipes</li>
+      </ul>
+     </article>
+     <article>
+      <h3>Pilotage de projet</h3>
+      <p>Une équipe alignée, un budget suivi, des mises en production sereines.</p>
+      <ul>
+       <li>Agile, Scrum, Kanban</li>
+       <li>Reporting KPI et budget</li>
+       <li>Mise en production &amp; suivi</li>
+      </ul>
+     </article>
+    </div>
+   </div>
+  </section>
+  <section id="ia" class="ess">
+   <div class="w g">
+    <div>
+     <div class="k">Formation ESSEC Business School</div>
+     <h2>IA, data et création de valeur</h2>
+     <p>J’ai complété mon expérience technique par la formation « IA, data et création de valeur » de l’ESSEC Business School.</p>
+     <p>Mon approche : partir du besoin métier et du résultat attendu, pas de la technologie. L’IA vient quand elle sert un objectif mesurable.</p>
+    </div>
+    <div class="sk">
+     <div>
+      <b>Du côté technique</b><span>15 ans de web : front, CMS, e-commerce, API, tests</span>
+     </div>
+     <div>
+      <b>Du côté métier</b><span>Échanges avec équipes produit, data et direction</span>
+     </div>
+     <div>
+      <b>Du côté valeur</b><span>KPI, budget, priorisation, risques</span>
+     </div>
+     <div>
+      <b>Du côté IA</b><span>Cas d’usage, data, adoption en entreprise</span>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section id="parcours">
+   <div class="w">
+    <div class="k">Parcours</div>
+    <h2>Des grands comptes aux projets sur mesure</h2>
+    <div class="tl">
+     <div class="r">
+      <div class="dt">Oct. 2024 – Avril 2026</div>
+      <div>
+       <h3>Responsable de Pôle Digital</h3>
+       <div class="c">Timmxware (Teamx)</div>
+       <p>Création et mise en ligne de sites et d’un intranet, maintenance de nombreux clients (RFI, RATP, CNGE…). Pilotage Agile d’équipes de 8+ personnes, KPI de vélocité, responsabilité des mises en production.</p>
+      </div>
+     </div>
+     <div class="r">
+      <div class="dt">Nov. 2020 – Oct. 2024</div>
+      <div>
+       <h3>Chef de projet / Lead dev front</h3>
+       <div class="c">Stellantis (Infotel)</div>
+       <p>Site Stellantisandyou.com : rituels Agile, moteur de recherche Algolia avec géolocalisation, accessibilité WCAG, performance et tests automatisés.</p>
+      </div>
+     </div>
+     <div class="r">
+      <div class="dt">2017 – 2020</div>
+      <div>
+       <h3>Dev front / Scrum Master</h3>
+       <div class="c">OUI SNCF · L’Occitane · Mazarine Digital</div>
+       <p>Gare et Connexion, redesign du site L’Occitane sur 62 pays, sites de luxe. Accessibilité, webperf, intégration responsive.</p>
+      </div>
+     </div>
+     <div class="r">
+      <div class="dt">2011 – 2016</div>
+      <div>
+       <h3>Dev front &amp; chef de projet technique</h3>
+       <div class="c">ENGIE · Timmxware · Websiting · Visualagency</div>
+       <p>Refonte Drupal d’ENGIE, sites vitrines et e-commerce (WordPress, Prestashop, Magento), formation d’équipes.</p>
+      </div>
+     </div>
+    </div>
+    <div class="cl">
+     <span>Stellantis</span><span>SNCF</span><span>L’Occitane</span><span>ENGIE</span><span>RATP</span>
+    </div>
+   </div>
+  </section>
+  <section id="contact" class="ct">
+   <div class="w g">
+    <div>
+     <div class="k">Contact</div>
+     <h2>Parlons de votre projet</h2>
+     <p style="color:var(--mut);margin-bottom:24px">Basé à Montevrain (RER A), j’interviens en Île-de-France et à distance.</p>
+     <a class="m" href="mailto:sabourdyjulian@gmail.com">sabourdyjulian@gmail.com</a> <a class="m" href="tel:+33788178843">07 88 17 88 43</a>
+    </div>
+    <form id="f">
+     <input id="n" placeholder="Votre nom" required><input id="e" type="email" placeholder="Votre email" required><textarea id="m" rows="5" placeholder="Votre besoin en quelques mots" required></textarea><button class="btn" style="border:0;cursor:pointer;font:600 17px 'Open Sans'">Envoyer par email</button>
+    </form>
+   </div>
+  </section>
+  <footer>
+   <div class="w">© 2026 Julian Sabourdy · Conseil web &amp; IA</div>
+  </footer>
+  <script>
+var f=document.getElementById("f"),n=document.getElementById("n"),m=document.getElementById("m"),e_=document.getElementById("e");
+f.onsubmit=function(ev){ev.preventDefault();location.href='mailto:sabourdyjulian@gmail.com?subject='+encodeURIComponent('Contact via votre site – '+n.value)+'&body='+encodeURIComponent(m.value+'\n\n'+n.value+' – '+e_.value)};
+</script>
+ </body>
+</html>
